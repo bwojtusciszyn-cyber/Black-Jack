@@ -14,11 +14,9 @@ h1 {
 #message-el {
     font-style: italic;
 }
-
-
  
 button {
-
+    display: block;
     color:#016f32;
     width: 150px;
     background-color: goldenrod;
@@ -27,4 +25,10 @@ button {
     font-weight: bold;
     border: none;
     border-radius: 3px;
+    margin:2px auto 2px auto;
+    cursor: pointer;
+}
+button:active{
+    color:black;
+    background-color: rgb(192, 207, 185);
 }
