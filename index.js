@@ -1,10 +1,11 @@
 let firstCard = 10
 let secondCard = 4
 let sum = firstCard + secondCard
+let cards = [firstCard,secondCard]
 let hasBlackJack = false
 let isAlive = true
 let message = ""
-let cards = [firstCard, secondCard]
+
 let messageEl =  document.getElementById("message-el")
 let sumEl = document.getElementById("sum-el")
 let cardsEl = document.getElementById("cards-el")
